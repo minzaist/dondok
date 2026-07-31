@@ -1,4 +1,15 @@
 [
+  { "merchant": "제로페이지", "amount": 18600, "transacted_at": "2026-01-05" },
+  { "merchant": "다이소", "amount": 32700, "transacted_at": "2026-01-09" },
+  { "merchant": "네이버 클라우드", "amount": 16500, "transacted_at": "2026-01-12" },
+  { "merchant": "카카오택시", "amount": 12400, "transacted_at": "2026-01-16" },
+  { "merchant": "한강이사 개발", "amount": 66000, "transacted_at": "2026-01-19" },
+  { "merchant": "온라인 문구", "amount": 29500, "transacted_at": "2026-01-22" },
+  { "merchant": "네이버 마일리지", "amount": 5900, "transacted_at": "2026-01-24" },
+  { "merchant": "서울공옌장 예약", "amount": 180000, "transacted_at": "2026-01-27" },
+  { "merchant": "프린트카페", "amount": 9600, "transacted_at": "2026-01-29" },
+  { "merchant": "카카오택시", "amount": 8700, "transacted_at": "2026-01-29" },
+
   { "merchant": "스타벅스", "amount": 15800, "transacted_at": "2026-02-03" },
   { "merchant": "CU편의점", "amount": 8900, "transacted_at": "2026-02-07" },
   { "merchant": "카카오택시", "amount": 9800, "transacted_at": "2026-02-10" },
